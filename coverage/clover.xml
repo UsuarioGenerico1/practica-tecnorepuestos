@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1778950289917" clover="3.2.0">
+  <project timestamp="1778950289917" name="All files">
+    <metrics statements="22" coveredstatements="22" conditionals="30" coveredconditionals="30" methods="4" coveredmethods="4" elements="56" coveredelements="56" complexity="0" loc="22" ncloc="22" packages="1" files="1" classes="1"/>
+    <file name="inventario.service.js" path="C:\Users\USER\Documents\gestion de la configuracion\practica\tecnorepuestos\src\services\inventario.service.js">
+      <metrics statements="22" coveredstatements="22" conditionals="30" coveredconditionals="30" methods="4" coveredmethods="4"/>
+      <line num="24" count="12" type="cond" truecount="4" falsecount="0"/>
+      <line num="25" count="2" type="stmt"/>
+      <line num="27" count="10" type="cond" truecount="2" falsecount="0"/>
+      <line num="28" count="1" type="stmt"/>
+      <line num="30" count="9" type="cond" truecount="2" falsecount="0"/>
+      <line num="31" count="2" type="stmt"/>
+      <line num="34" count="7" type="stmt"/>
+      <line num="35" count="7" type="stmt"/>
+      <line num="50" count="9" type="cond" truecount="4" falsecount="0"/>
+      <line num="51" count="2" type="stmt"/>
+      <line num="54" count="7" type="stmt"/>
+      <line num="55" count="9" type="stmt"/>
+      <line num="57" count="9" type="cond" truecount="4" falsecount="0"/>
+      <line num="58" count="2" type="stmt"/>
+      <line num="62" count="7" type="cond" truecount="4" falsecount="0"/>
+      <line num="63" count="2" type="stmt"/>
+      <line num="68" count="5" type="stmt"/>
+      <line num="82" count="11" type="cond" truecount="4" falsecount="0"/>
+      <line num="83" count="2" type="stmt"/>
+      <line num="85" count="9" type="cond" truecount="4" falsecount="0"/>
+      <line num="86" count="2" type="stmt"/>
+      <line num="88" count="7" type="stmt"/>
+    </file>
+  </project>
+</coverage>

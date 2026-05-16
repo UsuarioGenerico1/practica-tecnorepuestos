@@ -1,0 +1,21 @@
+tecnorepuestos/
+├── node_modules/            # Dependencias locales instaladas por pnpm
+├── public/                  # Recursos estáticos globales (imágenes, iconos)
+├── src/                     # Código fuente principal de la aplicación
+│   ├── assets/              # Archivos multimedia (logos de la empresa, estilos globales)
+│   ├── controllers/         # Lógica de control e interceptores de peticiones
+│   ├── db/                  # Scripts de conexión y configuraciones de la base de datos
+│   ├── models/              # Modelos de datos y mapeo de entidades relacionales
+│   ├── routes/              # Definición y enrutamiento de los endpoints de la API
+│   ├── services/            # Servicios encargados de las reglas operativas del negocio
+│   ├── test/                # Suite de pruebas automatizadas del sistema
+│   ├── App.css              # Estilos específicos del componente principal
+│   ├── App.jsx              # Componente raíz de la interfaz de usuario
+│   ├── index.css            # Estilos globales de la aplicación web
+│   └── main.jsx             # Punto de entrada de ejecución del frontend
+├── .gitignore               # Exclusiones de archivos para el control de versiones (Git)
+├── eslint.config.js         # Configuración del linter para la calidad del código fuente
+├── index.html               # Archivo HTML estático principal de la aplicación
+├── package.json             # Manifiesto de dependencias, scripts de arranque y metadatos
+├── pnpm-lock.yaml           # Archivo de bloqueo para asegurar la consistencia de dependencias
+└── README.md                # Documentación inicial y guía técnica del proyecto
